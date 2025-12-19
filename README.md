@@ -1,2 +1,1 @@
-# GitHubCloneProject
-coding 
+This is the description of my repo
